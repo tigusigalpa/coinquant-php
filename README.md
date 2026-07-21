@@ -15,8 +15,8 @@
 
 ## Related Projects and Documentation
 
-- **[coinquant-go Wiki](https://github.com/tigusigalpa/coinquant-php/wiki)** - Complete guides, API notes, and practical
-  usage examples.
+- **[coinquant-php Wiki](https://github.com/tigusigalpa/coinquant-php/wiki)** - Complete guides, API notes, and
+  practical usage examples.
 - **[coinquant-go](https://github.com/tigusigalpa/coinquant-go)** - The companion CoinQuant SDK for Golang projects.
 
 ## About

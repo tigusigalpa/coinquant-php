@@ -1,0 +1,15 @@
+/vendor/
+/composer.lock
+/.idea/
+/.vscode/
+/.phpunit.result.cache
+/.phpunit.cache/
+/node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
